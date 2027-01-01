@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Please cite the paper, and this repository if you use the programs or the data."
+title: "Limit theorems for Axiom A diffeomorphisms: programs and data"
+type: software
+version: 1.0.0
+date-released: 2026-12-31
+authors:
+  - family-names: Thiam
+    given-names: Abdoulaye
+    affiliation: "School of Mathematics and Natural Sciences, Allen University, Columbia, SC, USA"
+    email: athiam@allenuniversity.edu
+    orcid: "https://orcid.org/0009-0009-0731-0718"
+repository-code: "https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms"
+license: MIT
+keywords:
+  - "Axiom A diffeomorphisms"
+  - "exponential mixing"
+  - "central limit theorem"
+  - "almost sure invariance principle"
+  - "large deviations"
+  - "concentration inequalities"
+preferred-citation:
+  type: article
+  title: "Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities"
+  authors:
+    - family-names: Thiam
+      given-names: Abdoulaye
+      affiliation: "School of Mathematics and Natural Sciences, Allen University, Columbia, SC, USA"
+      email: athiam@allenuniversity.edu
+      orcid: "https://orcid.org/0009-0009-0731-0718"
+  year: 2026
+  status: preprint
+  url: "https://arxiv.org/abs/2604.18930"
