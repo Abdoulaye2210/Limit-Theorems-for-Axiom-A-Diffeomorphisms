@@ -1,0 +1,43 @@
+place in the paper,quantity,printed,computed,agrees
+Table 2,"D_n, n = 100",0.0709,0.07085726,yes
+Table 2,"sqrt(n) D_n, n = 100",0.709,0.7085726,yes
+Table 2,"-log P(N_n >= 0.9 n) / n, n = 100",0.1841,0.18414301,yes
+Table 2,"-log P(N_n <= 0.6 n) / n, n = 100",0.1133,0.11331229,yes
+Table 2,"D_n, n = 400",0.0355,0.035530643,yes
+Table 2,"sqrt(n) D_n, n = 400",0.711,0.71061286,yes
+Table 2,"-log P(N_n >= 0.9 n) / n, n = 400",0.1732,0.17318435,yes
+Table 2,"-log P(N_n <= 0.6 n) / n, n = 400",0.1045,0.1044689,yes
+Table 2,"D_n, n = 1600",0.0178,0.017768739,yes
+Table 2,"sqrt(n) D_n, n = 1600",0.711,0.71074954,yes
+Table 2,"-log P(N_n >= 0.9 n) / n, n = 1600",0.1692,0.16917446,yes
+Table 2,"-log P(N_n <= 0.6 n) / n, n = 1600",0.1010,0.10102333,yes
+Table 2,"D_n, n = 6400",0.0089,0.0088918048,yes
+Table 2,"sqrt(n) D_n, n = 6400",0.711,0.71134438,yes
+Table 2,"-log P(N_n >= 0.9 n) / n, n = 6400",0.1678,0.16784899,yes
+Table 2,"-log P(N_n <= 0.6 n) / n, n = 6400",0.0998,0.099841338,yes
+Table 2,I(0.9),0.1673,0.16726294,yes
+Table 2,I(0.6),0.0993,0.099303324,yes
+Table 3,"P(N_n >= 0.9 n), n = 50",6.005e-5,6.0049327e-05,yes
+Table 3,"exact / asymptotic, N_n >= 0.9 n, n = 50",0.9678,0.9677962,yes
+Table 3,"P(N_n <= 0.6 n), n = 50",2.350e-3,0.0023498911,yes
+Table 3,"exact / asymptotic, N_n <= 0.6 n, n = 50",0.9309,0.9309279,yes
+Table 3,"P(N_n >= 0.9 n), n = 100",1.006e-8,1.0064002e-08,yes
+Table 3,"exact / asymptotic, N_n >= 0.9 n, n = 100",0.9832,0.98317327,yes
+Table 3,"P(N_n <= 0.6 n), n = 100",1.199e-5,1.1992497e-05,yes
+Table 3,"exact / asymptotic, N_n <= 0.6 n, n = 100",0.9630,0.96302427,yes
+Table 3,"P(N_n >= 0.9 n), n = 200",3.906e-16,3.9059503e-16,yes
+Table 3,"exact / asymptotic, N_n >= 0.9 n, n = 200",0.9914,0.99137551,yes
+Table 3,"P(N_n <= 0.6 n), n = 200",4.204e-10,4.2037914e-10,yes
+Table 3,"exact / asymptotic, N_n <= 0.6 n, n = 200",0.9808,0.98078163,yes
+Table 3,"P(N_n >= 0.9 n), n = 400",8.219e-31,8.2185893e-31,yes
+Table 3,"exact / asymptotic, N_n >= 0.9 n, n = 400",0.9956,0.99563009,yes
+Table 3,"P(N_n <= 0.6 n), n = 400",7.110e-19,7.1103982e-19,yes
+Table 3,"exact / asymptotic, N_n <= 0.6 n, n = 400",0.9902,0.990187,yes
+Section 10.3,1 / (2 sigma sqrt(2 pi)),0.6669...,0.66697196,yes
+Section 12.2,D for t = 0.9,1.0869...,1.0869678,yes
+Section 12.2,D for t = 0.6,1.1708...,1.1708204,yes
+(12.5),constant for N_n >= 0.9 n,1.8805,1.8805193,yes
+(12.5),constant for N_n <= 0.6 n,2.5584,2.558356,yes
+Section 13.2,"variance of cos(2 pi x2), delta = -0.6",0.917,0.91670782,yes
+Section 13.2,"variance of cos(2 pi x2), delta = 0",0.5,0.49999999,yes
+Section 13.2,"variance of cos(2 pi x2), delta = 0.6",0.281,0.28143492,yes
