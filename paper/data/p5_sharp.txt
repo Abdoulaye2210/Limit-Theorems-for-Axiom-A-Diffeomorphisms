@@ -1,0 +1,39 @@
+--- 1. multiple correlations
+ok   the sum over the gaps bounds the triple correlations (96 cases)   largest quotient 1.10e-04
+--- 2. the Bernstein inequality
+ok   (11.3) and (11.5) hold for 41 chains, 9 values of s, n = 1, 2, 5, 20, 100   largest quotient of the exponents 0.7209
+ok   int F_n = 1   2.0e-15
+ok   (11.4) for the example, n = 25, 100, 400, 1600   largest quotient 0.123
+--- 3. the maximal coupling
+ok   marginals, positivity and the probabilities of different initial words (30 pairs)   5.6e-16
+--- 4. functions of many coordinates
+ok   (11.9) for random functions of seven symbols   largest quotient of the exponents 0.352
+ok   (11.10)
+ok   Corollary 11.5: the oscillation of w is at most (Omega - 1) osc(g)   largest quotient 0.983
+--- 5. constants of the example
+ok   L(m^2) - sigma^2 = (psi - mean)/(5 phi), m' = m/(5 phi), w' = w/(5 phi)
+ok   H = 1/sqrt5 + 1/(10 phi) = 0.5090..., B = 4/25, c = 1.9660...   (np.float64(0.5090169943749473), np.float64(0.15999999999999998), np.float64(1.9660320337167319))
+ok   (11.4) is better than (10.3) for t < 0.056 n   0.05623
+ok   Omega_0 = phi   1.6180339887499038
+ok   fibre oscillation of m = phi/sqrt5 and the exponent 10/phi^2 = 3.819...
+ok   closed formula (11.7): 1.7e3 for theta = 1/2, less than 48 for small theta   ('1720.94', '47.4581')
+--- 6. exact asymptotics for a function which is not arithmetic
+ok   the law of S_n G has total mass 1   [1243, 19363, 307843]
+ok   s = 0.3: exact/asymptotic for 81 values of c in [0, 2]   n=40: mean 0.7272, largest deviation 0.393; n=160: mean 0.8974, largest deviation 0.147; n=640: mean 0.9708, largest deviation 0.055;
+ok   s = 0.6: exact/asymptotic for 81 values of c in [0, 2]   n=40: mean 0.8212, largest deviation 0.402; n=160: mean 0.9613, largest deviation 0.156; n=640: mean 0.9906, largest deviation 0.080;
+ok   s = -0.8: exact/asymptotic for 81 values of c in [0, 2]   n=40: mean 0.7735, largest deviation 0.449; n=160: mean 0.9284, largest deviation 0.166; n=640: mean 0.9808, largest deviation 0.068;
+--- 7. integer-valued functions: Table 3
+ok   s = log(64/9), D = 1.0869..., constant 1.8805; s = -log 6, D = 1.1708..., constant 2.5584   ('1.0869678', '1.8805193', '1.1708204', '2.558356')
+ok   the negative logarithms are -0.6315... and -0.9393...
+     50 6.0049e-5 0.9678 0.0023499 0.93093
+     100 1.0064e-8 0.98317 1.1992e-5 0.96302
+     200 3.906e-16 0.99138 4.2038e-10 0.98078
+     400 8.2186e-31 0.99563 7.1104e-19 0.99019
+ok   Table 3
+--- 8. a dissipative Anosov map, initial law = Lebesgue measure
+ok   the mean of log|det Df| is negative and the Lebesgue mean of G differs from the mean for the SRB measure   -0.0311; -0.0027, -0.0923
+ok   Kolmogorov distance of the normalized sums under the Lebesgue measure from the normal law   [(50, 0.005739084984907439), (400, 0.0036129822399030287)], variance 1.6380
+--- 9. the second derivative of a small bounded analytic function
+ok   |D''(0)| <= 16 N^2 e/s0^2 for 400 functions   largest quotient 0.046
+
+ALL CHECKS PASS

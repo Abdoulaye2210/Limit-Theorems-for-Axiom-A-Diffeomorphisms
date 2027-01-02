@@ -1,0 +1,48 @@
+ok   smallest value on the side q = 0: log 2 - log phi, at p = 1/(phi sqrt 5)   0.2119 at 0.2764
+ok   value log 2 on the side q = p
+ok   Legendre transform of the pressure at (0.3,0.05)
+ok   Legendre transform of the pressure at (0.55,0.2)
+ok   Legendre transform of the pressure at (0.7,0.5)
+ok   fig:vector_rate: c1   71 points
+ok   fig:vector_rate: c2   71 points
+ok   fig:vector_rate: c3   71 points
+ok   fig:vector_rate: c4   71 points
+ok   fig:vector_rate: c5   86 points
+ok   fig:vector_rate: c6   86 points
+ok   fig:vector_rate: bernoulli   41 points
+ok   for a given p the smallest value is attained at q = p^2
+ok   orbit of (sqrt 2, sqrt 3): one symbol for each point, no two consecutive symbols 1   distance to the sides 7e-08
+ok   orbit of (sqrt 2, sqrt 7): one symbol for each point, no two consecutive symbols 1   distance to the sides 1e-06
+ok   orbit of (sqrt 3, sqrt 7): one symbol for each point, no two consecutive symbols 1   distance to the sides 7e-07
+ok   fig:golden_path: path   801 points
+ok   fig:golden_path: lil   701 points
+ok   quotient of the law of the iterated logarithm for 100 <= n <= 10^6   between -0.285 and 0.169; sigma = 0.2991; N_n = 723913 for n = 10^6
+ok   fig:golden_runs: orbit1   24 points
+ok   fig:golden_runs: orbit2   26 points
+ok   fig:golden_runs: orbit3   24 points
+ok   longest stays for n <= 10^6: 28, 25, 26; log(10^6)/log phi = 28.7   [(453656, 28), (617834, 25), (783977, 26)], 28.7098
+ok   fig:golden_tails: upper   66 points
+ok   fig:golden_tails: lower   57 points
+ok   fig:golden_tails: bernstein   66 points
+ok   constant exponents 5/2, 10/phi^2 and 2/phi^2, divided by 1/(2 sigma^2)   0.4472, 0.6833, 0.1367
+ok   c_psi = 1.9660..., (11.4) is better than (10.3) for eps < 0.056 and than its improved form for eps < 0.021   1.96603, 0.0562, 0.0211, 0.2874
+ok   all exponents are at most the rate of the probability
+ok   the probabilities have the sum 1
+ok   constants 1.8805 and 2.5584, D = 1.0869 and 1.1708   1.88052, 2.55836
+ok   fig:golden_exact_ratio: upper   10 points
+ok   fig:golden_exact_ratio: lower   10 points
+ok   ratios of the table for n = 50, 100, 200, 400
+ok   n times the relative error   1.45, 1.531, 1.61, 1.683, 1.725, 1.748, 1.76, 1.766, 1.769, 1.771; 2.934, 3.193, 3.454, 3.698, 3.844, 3.925, 3.969, 3.991, 4.002, 4.008
+ok   variance 1/2 for delta = 0, first covariance -J_1(delta)/2
+ok   asymptotic variances for delta = -0.8, -0.6, 0.6, 0.8   1.1483, 0.9167, 0.2814, 0.2417
+ok   delta = -0.8: the first covariances from a grid of 1024 x 1024 points   3.4e-15
+ok   delta = 0.6: the first covariances from a grid of 1024 x 1024 points   5.6e-17
+ok   delta = -0.6: second derivative of the pressure at 0 and variance   0.916708, 0.916708; truncation at 18 and 24: 4e-13; t from -0.793 to 0.994; I = 0.524, 0.607 there
+ok   delta = 0.0: second derivative of the pressure at 0 and variance   0.500000, 0.500000; truncation at 18 and 24: 0e+00; t from -0.754 to 0.754; I = 0.694, 0.694 there
+ok   delta = 0.6: second derivative of the pressure at 0 and variance   0.281435, 0.281435; truncation at 18 and 24: 1e-16; t from -0.551 to 0.891; I = 0.659, 0.948 there
+ok   fig:variance_family: variance   17 points
+ok   fig:variance_family: minus   61 points
+ok   fig:variance_family: zero   61 points
+ok   fig:variance_family: plus   61 points
+ok   7 constants typed into the drawings
+all checks passed (6 figures, 2482 points)
