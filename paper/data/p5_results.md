@@ -48,8 +48,8 @@
 | Sec. 10.3 (after Figure 3) | the concentration exponent (5/2)(t - mean)^2 lies below I_psi on (1/2, 1) |  | 499 grid points | OK |
 | Sec. 10.3 | 1/log phi | 2.078... | 2.07808692123503 | OK |
 | Sec. 10.3 | mu_0([0^l]) = phi^{2-l}/sqrt5 |  | SymPy, l = 1..8 | OK |
-| Sec. 10.3 | C_BE for theta = 1/2 (Part I, Remark 12.6) | 1.2\cdot10^{53} | 1.16204959991471e+53 | OK |
-| Sec. 10.3 | C_* gamma_*/(1 - gamma_*) for theta = 1/2 | 1.06\cdot10^{13} | 10581665929440.3 | OK |
+| Sec. 10.3 | C_BE for theta = 1/2 (Part I, Remark 12.6) | 1.2 · 10<sup>53</sup> | 1.16204959991471e+53 | OK |
+| Sec. 10.3 | C_* gamma_*/(1 - gamma_*) for theta = 1/2 | 1.06 · 10<sup>13</sup> | 10581665929440.3 | OK |
 | Figure 3(a) | the three curves (rate function, quadratic approximation, concentration exponent), 303 points |  | max deviation 0.000050 (4 decimals printed) | OK |
 | Figure 3(a) | the exact rates for n = 100 (41 points) and n = 1600 (41 points), t = 0.55, 0.56, ..., 0.95 |  | max deviation 0.0000048 (5 decimals printed) | OK |
 | Figure 3(b) | point probabilities for n = 100 (23 points) and n = 400 (47 points), and the normal density (161 points) |  | max deviation 0.0000049 (5 decimals printed) | OK |
