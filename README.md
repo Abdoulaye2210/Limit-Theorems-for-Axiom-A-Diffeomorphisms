@@ -19,7 +19,9 @@ The paper with its programs, data, tables and figures
 
 Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA, athiam@allenuniversity.edu
 
-<p align="center"><img src="figures/partition.png" width="860" alt="The two squares of the Markov partition on the torus with 1500 points of an orbit, and their images under the map"></p>
+<p align="center"><img src="figures/partition.png" width="900" alt="The two squares of the Markov partition on the torus with 1500 points of an orbit, and their images under the map"></p>
+
+**Figure 1.** The Markov partition of Adler and Weiss. (a) The squares $`R_{0}`$ and $`R_{1}`$ on the torus and the first 1500 points of the orbit of $`(\sqrt{2}, \sqrt{3})`$ modulo 1. (b) The squares in the plane and their images, which are stretched by $`\varphi`$ and contracted by $`1/\varphi`$.
 
 ## Abstract of the paper
 
@@ -27,94 +29,96 @@ We prove limit theorems for Birkhoff sums of Hölder functions with respect to e
 
 ## What is computed here
 
-The paper proves limit theorems for the sums S_n G = G + G∘f + ... + G∘f^(n-1) of a Hölder function along the orbits of an Axiom A diffeomorphism. In one example every quantity of these theorems can be computed: f is the automorphism of the torus with the matrix (1 1; 1 0), and N_n(x) is the number of visits of the orbit of x to the square R0 of the Markov partition of Adler and Weiss. For a random point x all probabilities of N_n are known exactly,
+The paper proves limit theorems for the sums $`S_{n} G = G + G\circ f + \dots + G\circ f^{n-1}`$ of a Hölder function along the orbits of an Axiom A diffeomorphism. In one example every quantity of these theorems can be computed: $`f`$ is the automorphism of the torus with the matrix $`\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)`$, and $`N_{n}(x)`$ is the number of visits of the orbit of $`x`$ to the square $`R_{0}`$ of the Markov partition of Adler and Weiss. For a random point $`x`$ all probabilities of $`N_{n}`$ are known exactly,
 
-P(N_n = z) = φ^(-n) 5^(-1/2) [ φ² C(z-1, j) + 2φ C(z-1, j-1) + C(z-1, j-2) ],  j = n - z,  φ = (1 + √5)/2,
+```math
+P(N_n=z)=\varphi^{-n}\,5^{-1/2}\left[\varphi^2\binom{z-1}{j}+2\varphi\binom{z-1}{j-1}+\binom{z-1}{j-2}\right],\qquad j=n-z,\quad \varphi=\frac{1+\sqrt5}{2},
+```
 
-so that the central limit theorem, the Berry-Esseen bound, the large deviations and their sharp asymptotics can be compared with exact numbers up to n = 6400. The programs also follow three orbits for one million steps with exact arithmetic (integers of about 694 000 binary digits), and compute the variance and the rate function of cos(2πx₂) for perturbed maps.
+so that the central limit theorem, the Berry-Esseen bound, the large deviations and their sharp asymptotics can be compared with exact numbers up to $`n = 6400`$. The programs also follow three orbits for one million steps with exact arithmetic (integers of about 694 000 binary digits), and compute the variance and the rate function of $`\cos(2\pi x_{2})`$ for perturbed maps.
 
 ## Figures
 
-<p align="center"><img src="figures/partition.png" width="900" alt="The two squares of the Markov partition on the torus with 1500 points of an orbit, and their images under the map"></p>
-
-**Figure 1.** The Markov partition of Adler and Weiss. (a) The squares R0 and R1 on the torus and the first 1500 points of the orbit of (√2, √3) modulo 1. (b) The squares in the plane and their images, which are stretched by φ and contracted by 1/φ.
+*Figure 1 stands at the top of this page.*
 
 <p align="center"><img src="figures/law_of_visits.png" width="900" alt="Exact law of the number of visits and the normal density"></p>
 
-**Figure 2.** The central limit theorem. (a) The exact probabilities of N_50 and the normal density with mean 0.7236 n and variance 0.0894 n. (b) The probabilities for n = 50, 200 and 800 after rescaling; the points lie on the normal density (lattice form of the local limit theorem).
+**Figure 2.** The central limit theorem. (a) The exact probabilities of $`N_{50}`$ and the normal density with mean $`0.7236\,n`$ and variance $`0.0894\,n`$. (b) The probabilities for $`n = 50, 200`$ and 800 after rescaling; the points lie on the normal density (lattice form of the local limit theorem).
 
 <p align="center"><img src="figures/kolmogorov_distance.png" width="900" alt="Kolmogorov distance to the normal law on logarithmic scales and exponential rates of two rare events"></p>
 
-**Figure 3.** The rate of convergence. (a) The Kolmogorov distance D_n between the law of N_n and the normal law decreases like n^(-1/2). (b) The products √n D_n tend to 0.711 and stay above 0.667, which is half of the largest jump of the distribution function. (c) The exponential rates of the events N_n ≥ 0.9 n and N_n ≤ 0.6 n, and their limits 0.1673 and 0.0993 (thick lines).
+**Figure 3.** The rate of convergence. (a) The Kolmogorov distance $`D_{n}`$ between the law of $`N_{n}`$ and the normal law decreases like $`n^{-1/2}`$. (b) The products $`\sqrt{n} D_{n}`$ tend to 0.711 and stay above 0.667, which is half of the largest jump of the distribution function. (c) The exponential rates of the events $`N_{n} \ge 0.9\,n`$ and $`N_{n} \le 0.6\,n`$, and their limits 0.1673 and 0.0993 (thick lines).
 
 <p align="center"><img src="figures/rate_function.png" width="900" alt="Rate function of the large deviations with exact values for finite n"></p>
 
-**Figure 4.** Large deviations. (a) The rate function I(t) = log φ - H(t), the exact values -(1/n) log P(N_n ≥ tn) (on the left of the mean: N_n ≤ tn) for n = 25, 100 and 400, the quadratic approximation, and the exponents of the concentration inequality (10.3) of the paper and of its improved form. (b) The exact values minus I(t).
+**Figure 4.** Large deviations. (a) The rate function $`I(t) = \log\,\varphi - H(t)`$, the exact values $`-\tfrac{1}{n}\,\log\,P(N_{n} \ge tn)`$ (on the left of the mean: $`N_{n} \le tn`$) for $`n = 25, 100`$ and 400, the quadratic approximation, and the exponents of the concentration inequality (10.3) of the paper and of its improved form. (b) The exact values minus $`I(t)`$.
 
 <p align="center"><img src="figures/large_deviations.png" width="900" alt="Exact probabilities of rare events compared with their sharp asymptotics"></p>
 
-**Figure 5.** Sharp asymptotics of Bahadur-Rao type. (a) Exact probabilities of two rare events (points), down to 10^(-30), and the asymptotic values c n^(-1/2) e^(-n I(t)) with c = 1.8805 for t = 0.9 and c = 2.5584 for t = 0.6 (lines). (b) The relative error of the asymptotic values is of the order 1/n.
+**Figure 5.** Sharp asymptotics of Bahadur-Rao type. (a) Exact probabilities of two rare events (points), down to $`10^{-30}`$, and the asymptotic values $`c n^{-1/2} e^{-n I(t)}`$ with $`c = 1.8805`$ for $`t = 0.9`$ and $`c = 2.5584`$ for $`t = 0.6`$ (lines). (b) The relative error of the asymptotic values is of the order $`1/n`$.
 
 <p align="center"><img src="figures/orbits.png" width="900" alt="Rescaled counting process of three orbits of one million steps, law of the iterated logarithm and longest stays"></p>
 
-**Figure 6.** Three orbits of one million steps. (a) The rescaled counting process for the points (√2, √3), (√2, √7) and (√3, √7) and, for comparison, 40 simulated paths of the Markov chain with the same law. (b) The quotient of the law of the iterated logarithm, (N_n - 0.7236 n)/(2n log log n)^(1/2). (c) The longest stay in R0 up to the time n grows like log n / log φ.
+**Figure 6.** Three orbits of one million steps. (a) The rescaled counting process for the points $`(\sqrt{2}, \sqrt{3})`$, $`(\sqrt{2}, \sqrt{7})`$ and $`(\sqrt{3}, \sqrt{7})`$ and, for comparison, 40 simulated paths of the Markov chain with the same law. (b) The quotient of the law of the iterated logarithm, $`(N_{n} - 0.7236\,n)/(2n\,\log\,\log\,n)^{1/2}`$. (c) The longest stay in $`R_{0}`$ up to the time $`n`$ grows like $`\log\,n/\log\,\varphi`$.
 
 <p align="center"><img src="figures/two_frequencies.png" width="900" alt="Rate function of two frequencies, as level lines and as a surface"></p>
 
-**Figure 7.** Two frequencies together: the rate function of the frequency t₁ of the symbol 2 and the frequency t₂ of the word 22 under the measure of maximal entropy of the full shift. (a) Level lines. (b) The graph above its map. The function is zero only at (1/2, 1/4).
+**Figure 7.** Two frequencies together: the rate function of the frequency $`t_{1}`$ of the symbol 2 and the frequency $`t_{2}`$ of the word 22 under the measure of maximal entropy of the full shift. (a) Level lines. (b) The graph above its map. The function is zero only at (1/2, 1/4).
 
 <p align="center"><img src="figures/perturbed_maps.png" width="900" alt="Deformed grid of a perturbed map, its asymptotic variance and its rate functions"></p>
 
-**Figure 8.** Perturbed maps g_δ(x₁, x₂) = f_C(x₁, x₂ + δ sin(2πx₁)/(2π)) with the matrix C = (2 1; 1 1). (a) The image of a grid under the shear. (b) The asymptotic variance of cos(2πx₂) for 33 values of δ. (c) The rate functions as a surface over the (t, δ) plane.
+**Figure 8.** Perturbed maps $`g_{\delta}(x_{1}, x_{2}) = f_{C}(x_{1}, x_{2} + \delta\,\sin(2\pi x_{1})/(2\pi))`$ with the matrix $`C=\left(\begin{smallmatrix}2&1\\1&1\end{smallmatrix}\right)`$. (a) The image of a grid under the shear. (b) The asymptotic variance of $`\cos(2\pi x_{2})`$ for 33 values of $`\delta`$. (c) The rate functions as a surface over the $`(t, \delta)`$ plane.
 
 ## Tables
 
 The program `check_tables.py` compares 42 numbers that are printed in the paper with the values computed here; all agree (`data/printed_and_computed.csv`).
 
-The distribution of the number N_n of visits to R0 (Table 2 of the paper):
+The distribution of the number $`N_{n}`$ of visits to $`R_{0}`$ (Table 2 of the paper):
 
-| n | D_n | √n D_n | -(1/n) log P(N_n ≥ 0.9 n) | -(1/n) log P(N_n ≤ 0.6 n) |
+| $`n`$ | $`D_{n}`$ | $`\sqrt{n} D_{n}`$ | $`-\tfrac{1}{n}\,\log\,P(N_{n} \ge 0.9\,n)`$ | $`-\tfrac{1}{n}\,\log\,P(N_{n} \le 0.6\,n)`$ |
 |---:|---:|---:|---:|---:|
 | 100 | 0.0709 | 0.709 | 0.1841 | 0.1133 |
 | 400 | 0.0355 | 0.711 | 0.1732 | 0.1045 |
 | 1600 | 0.0178 | 0.711 | 0.1692 | 0.1010 |
 | 6400 | 0.0089 | 0.711 | 0.1678 | 0.0998 |
-| limit | 0 | | 0.1673 | 0.0993 |
+| limit | 0 |  | 0.1673 | 0.0993 |
 
 Exact probabilities of large deviations and the quotient of the exact and the asymptotic value (Table 3 of the paper):
 
-| n | P(N_n ≥ 0.9 n) | exact / asymptotic | P(N_n ≤ 0.6 n) | exact / asymptotic |
+| $`n`$ | $`P(N_{n} \ge 0.9\,n)`$ | exact / asymptotic | $`P(N_{n} \le 0.6\,n)`$ | exact / asymptotic |
 |---:|---:|---:|---:|---:|
-| 50 | 6.005 · 10⁻⁵ | 0.9678 | 2.350 · 10⁻³ | 0.9309 |
-| 100 | 1.006 · 10⁻⁸ | 0.9832 | 1.199 · 10⁻⁵ | 0.9630 |
-| 200 | 3.906 · 10⁻¹⁶ | 0.9914 | 4.204 · 10⁻¹⁰ | 0.9808 |
-| 400 | 8.219 · 10⁻³¹ | 0.9956 | 7.110 · 10⁻¹⁹ | 0.9902 |
+| 50 | $`6.005 \cdot 10^{-5}`$ | 0.9678 | $`2.350 \cdot 10^{-3}`$ | 0.9309 |
+| 100 | $`1.006 \cdot 10^{-8}`$ | 0.9832 | $`1.199 \cdot 10^{-5}`$ | 0.9630 |
+| 200 | $`3.906 \cdot 10^{-16}`$ | 0.9914 | $`4.204 \cdot 10^{-10}`$ | 0.9808 |
+| 400 | $`8.219 \cdot 10^{-31}`$ | 0.9956 | $`7.110 \cdot 10^{-19}`$ | 0.9902 |
 
 ## Contents
 
 | File | Contents |
-|---|---|
-| [`paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf`](paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf) | The paper, version of January 2027, 85 pages |
+|:---|:---|
+| **[The paper (PDF)](paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf)** | Version of January 2027, 85 pages |
 | [`paper/figures/`](paper/figures/) | The 10 figures and the 3 tables of the paper as pictures |
 | [`paper/programs/`](paper/programs/) | The programs that are named in the paper |
 | [`paper/data/`](paper/data/) | What these programs print, and the coordinates of the curves in the figures of the paper |
-| `limit_theorems.py` | All computations: exact law of N_n, rate functions, constants of the sharp asymptotics, orbits with exact arithmetic, perturbed maps |
-| `make_data.py` | Writes the tables of `data/` |
-| `figures.py` | Draws the figures of `figures/` from the tables of `data/` |
-| `plotstyle.py` | Colours and letters of the figures |
-| `check_tables.py` | Compares the numbers printed in the paper with the computed values, and the pressure of the map with δ = 0 with sums over its 103 680 periodic points of period 12 |
-| `data/law_of_visits.csv` | P(N_n = k) for n = 50, 200, 800 |
-| `data/kolmogorov_distance.csv` | D_n and the exponential rates for n = 25, 50, ..., 6400 |
-| `data/exact_rates.csv` | Exact rates, rate function, quadratic approximation and exponents of the inequalities |
-| `data/large_deviations.csv` | Exact and asymptotic probabilities for n = 20, ..., 6400 |
-| `data/orbit_counts.csv` | N_k along three orbits of 10⁶ steps, at 801 times |
-| `data/simulated_counts.csv` | The same for 40 simulated paths (seed 2026) |
-| `data/iterated_logarithm.csv` | Quotient of the law of the iterated logarithm |
-| `data/longest_stays.csv` | Longest stay in R0 up to the time n |
-| `data/rate_two_frequencies.csv` | Rate function of two frequencies on a grid |
-| `data/variance_perturbed.csv` | Asymptotic variance of cos(2πx₂) for g_δ |
-| `data/rate_perturbed.csv` | Pressure and rate function of cos(2πx₂) for g_δ |
-| `data/printed_and_computed.csv` | The printed numbers beside the computed ones |
+| **Programs** |  |
+| [`limit_theorems.py`](limit_theorems.py) | All computations: exact law of $`N_{n}`$, rate functions, constants of the sharp asymptotics, orbits with exact arithmetic, perturbed maps |
+| [`make_data.py`](make_data.py) | Writes the tables of `data/` |
+| [`figures.py`](figures.py) | Draws the figures of `figures/` from the tables of `data/` |
+| [`plotstyle.py`](plotstyle.py) | Colours and letters of the figures |
+| [`check_tables.py`](check_tables.py) | Compares the numbers printed in the paper with the computed values, and the pressure of the map with $`\delta = 0`$ with sums over its 103 680 periodic points of period 12 |
+| **Data**, in the folder [`data/`](data/) |  |
+| [`law_of_visits.csv`](data/law_of_visits.csv) | $`P(N_{n} = k)`$ for $`n = 50, 200, 800`$ |
+| [`kolmogorov_distance.csv`](data/kolmogorov_distance.csv) | $`D_{n}`$ and the exponential rates for $`n = 25, 50, \dots , 6400`$ |
+| [`exact_rates.csv`](data/exact_rates.csv) | Exact rates, rate function, quadratic approximation and exponents of the inequalities |
+| [`large_deviations.csv`](data/large_deviations.csv) | Exact and asymptotic probabilities for $`n = 20, \dots , 6400`$ |
+| [`orbit_counts.csv`](data/orbit_counts.csv) | $`N_{k}`$ along three orbits of $`10^{6}`$ steps, at 801 times |
+| [`simulated_counts.csv`](data/simulated_counts.csv) | The same for 40 simulated paths (seed 2026) |
+| [`iterated_logarithm.csv`](data/iterated_logarithm.csv) | Quotient of the law of the iterated logarithm |
+| [`longest_stays.csv`](data/longest_stays.csv) | Longest stay in $`R_{0}`$ up to the time $`n`$ |
+| [`rate_two_frequencies.csv`](data/rate_two_frequencies.csv) | Rate function of two frequencies on a grid |
+| [`variance_perturbed.csv`](data/variance_perturbed.csv) | Asymptotic variance of $`\cos(2\pi x_{2})`$ for $`g_{\delta}`$ |
+| [`rate_perturbed.csv`](data/rate_perturbed.csv) | Pressure and rate function of $`\cos(2\pi x_{2})`$ for $`g_{\delta}`$ |
+| [`printed_and_computed.csv`](data/printed_and_computed.csv) | The printed numbers beside the computed ones |
 
 ## How to repeat the computations
 
@@ -142,9 +146,11 @@ python check_tables.py        # compares with the tables of the paper
 ```bibtex
 @misc{Thiam2026PartV,
   author = {Abdoulaye Thiam},
-  title  = {Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities},
+  title  = {Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing
+            to the Central Limit Theorem, Large Deviations, and Concentration Inequalities},
   year   = {2026},
-  note   = {Part V of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint, version of January 2027},
+  note   = {Part V of a six-part series on the thermodynamic formalism of hyperbolic
+            dynamical systems. Preprint, version of January 2027},
   doi    = {10.48550/arXiv.2604.18930},
   eprint = {2604.18930},
   archivePrefix = {arXiv}
