@@ -1,8 +1,21 @@
 # Limit theorems for Axiom A diffeomorphisms
 
-Programs, data and figures for the paper
+The paper with its programs, data, tables and figures
 
-> Abdoulaye Thiam, **Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities**, preprint, 2026. Part V of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. A first version is [arXiv:2604.18930](https://arxiv.org/abs/2604.18930).
+> Abdoulaye Thiam, **Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities**, preprint, January 2027. Part V of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
+>
+> **[Open the paper (PDF, 85 pages)](paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf)**
+
+| | |
+|:---|:---|
+| **Comments** | 85 pages, 10 figures, 3 tables. Part V of a six-part series. This version of January 2027 is newer than the versions on arXiv |
+| **Key words and phrases** | Axiom A diffeomorphisms, exponential mixing, central limit theorem, almost sure invariance principle, large deviations, concentration inequalities |
+| **Subjects** | Dynamical Systems (math.DS); Mathematical Physics (math-ph); Probability (math.PR) |
+| **MSC classes** | Primary 37D35; Secondary 37A25, 37D20, 60E15, 60F05, 60F10, 60F17 |
+| **Cite as** | [arXiv:2604.18930](https://arxiv.org/abs/2604.18930) [math.DS] |
+| **DOI** | [10.48550/arXiv.2604.18930](https://doi.org/10.48550/arXiv.2604.18930) |
+| **ResearchGate** | [researchgate.net/publication/404059363](https://www.researchgate.net/publication/404059363) |
+| **License** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA, athiam@allenuniversity.edu
 
@@ -11,9 +24,6 @@ Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen Unive
 ## Abstract of the paper
 
 We prove limit theorems for Birkhoff sums of Hölder functions with respect to equilibrium states of Hölder potentials on mixing basic sets of Axiom A diffeomorphisms and, on attractors, to the Riemannian volume. The classical theorems follow from the spectral gap of Part I and the Markov coding of Part III, with closed formulas for the constants: exponential decay of multiple correlations, ψ-mixing of Markov partitions, the central limit theorem with the Berry-Esseen bound and its local form, the almost sure invariance principle with any error exponent above one quarter, and large and moderate deviations for Birkhoff averages and empirical measures. We add the following results. Multiple correlations are bounded by a sum over the gaps between consecutive times, so that one short gap does not spoil the estimate. Birkhoff sums satisfy an inequality of Bernstein type with the asymptotic variance in the leading term, and every separately Hölder continuous function of an orbit segment satisfies one of Gaussian type; the constants are explicit, and the second inequality controls the Kantorovich distance of empirical measures to the equilibrium state. Large deviations have exact asymptotics of Bahadur-Rao type. If the initial point has an absolutely continuous distribution on the basin of an attractor, the central limit theorem, its functional form and the law of the iterated logarithm hold; the proof uses the Volume Lemma, not the absolute continuity of the stable foliation. The asymptotic variance and the rate function depend Hölder continuously on the diffeomorphism, up to a logarithmic factor for the variance. For the visits of an automorphism of the torus to a rectangle of a Markov partition all quantities are computed exactly; the closed formulas are far from sharp. This is Part V of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
-
-**Key words:** Axiom A diffeomorphisms, exponential mixing, central limit theorem, almost sure invariance principle, large deviations, concentration inequalities.  
-**MSC 2020:** Primary 37D35; secondary 37A25, 37D20, 60E15, 60F05, 60F10, 60F17.
 
 ## What is computed here
 
@@ -84,6 +94,10 @@ Exact probabilities of large deviations and the quotient of the exact and the as
 
 | File | Contents |
 |---|---|
+| [`paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf`](paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf) | The paper, version of January 2027, 85 pages |
+| [`paper/figures/`](paper/figures/) | The 10 figures and the 3 tables of the paper as pictures |
+| [`paper/programs/`](paper/programs/) | The programs that are named in the paper |
+| [`paper/data/`](paper/data/) | What these programs print, and the coordinates of the curves in the figures of the paper |
 | `limit_theorems.py` | All computations: exact law of N_n, rate functions, constants of the sharp asymptotics, orbits with exact arithmetic, perturbed maps |
 | `make_data.py` | Writes the tables of `data/` |
 | `figures.py` | Draws the figures of `figures/` from the tables of `data/` |
@@ -114,14 +128,14 @@ python check_tables.py        # compares with the tables of the paper
 
 ## The six Parts
 
-| Part | Title | Programs and data |
-|---|---|---|
-| I | Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants | [Gibbs-Measures-Explicit-Constants](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants) |
-| II | The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems | [Topological-Pressure-and-Phase-Transitions](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions) |
-| III | From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants | [Shadowing-and-Markov-Partitions](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions) |
-| IV | Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms | [SRB-Measures-and-Transfer-Operators](https://github.com/Abdoulaye2210/SRB-Measures-and-Transfer-Operators) |
-| V | Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities | this repository |
-| VI | Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms | [Multifractal-Analysis-and-Fluctuation-Theorems](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems) |
+| Part | Title | Paper | Programs and data |
+|---|---|---|---|
+| I | Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants | [PDF](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants/blob/main/paper/Thiam_2027_Part_I_Gibbs_Measures_on_Subshifts_of_Finite_Type.pdf) | [Gibbs-Measures-Explicit-Constants](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants) |
+| II | The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems | [PDF](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions/blob/main/paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) | [Topological-Pressure-and-Phase-Transitions](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions) |
+| III | From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants | [PDF](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions/blob/main/paper/Thiam_2027_Part_III_Shadowing_Markov_Partitions_and_Coding_of_Axiom_A_Diffeomorphisms.pdf) | [Shadowing-and-Markov-Partitions](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions) |
+| IV | Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms | [PDF](https://github.com/Abdoulaye2210/SRB-Measures-and-Transfer-Operators/blob/main/paper/Thiam_2027_Part_IV_Transfer_Operators_and_SRB_Measures_for_Axiom_A_Diffeomorphisms.pdf) | [SRB-Measures-and-Transfer-Operators](https://github.com/Abdoulaye2210/SRB-Measures-and-Transfer-Operators) |
+| V | Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities | [PDF](paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf) | this repository |
+| VI | Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms | [PDF](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems/blob/main/paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf) | [Multifractal-Analysis-and-Fluctuation-Theorems](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems) |
 
 ## Citation
 
@@ -130,10 +144,11 @@ python check_tables.py        # compares with the tables of the paper
   author = {Abdoulaye Thiam},
   title  = {Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities},
   year   = {2026},
-  note   = {Part V of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint},
+  note   = {Part V of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint, version of January 2027},
+  doi    = {10.48550/arXiv.2604.18930},
   eprint = {2604.18930},
   archivePrefix = {arXiv}
 }
 ```
 
-© 2026 Abdoulaye Thiam. The programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
+© 2026 Abdoulaye Thiam. The paper, the programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
